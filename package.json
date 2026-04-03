@@ -1,0 +1,64 @@
+{
+  "name": "use-form-guard",
+  "version": "0.1.0",
+  "description": "Framework-agnostic React hook to prevent accidental navigation when a form has unsaved changes. Works with React Hook Form, Formik, or any boolean dirty state.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "react",
+    "hook",
+    "form",
+    "unsaved",
+    "navigation",
+    "guard",
+    "beforeunload",
+    "nextjs",
+    "app-router",
+    "react-hook-form",
+    "formik",
+    "dirty"
+  ],
+  "author": "rl0425",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rl0425/use-form-guard"
+  },
+  "bugs": {
+    "url": "https://github.com/rl0425/use-form-guard/issues"
+  },
+  "homepage": "https://github.com/rl0425/use-form-guard#readme",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm run test:run"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "@types/react": "^19.2.14",
+    "jsdom": "^26.1.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}
